@@ -78,6 +78,17 @@
   "link": "https://www.merx.com/public/solicitations/4080756255/abstract?origin=0"
  },
  {
+  "id": "3b001615-36a1-45e3-aa9e-01f87895e92b",
+  "title": "Invitation to Qualify to Canadian Government’s Artificial Intelligence Source List",
+  "country": "Canada",
+  "organisation": "Public Services and Procurement Canada",
+  "deadline": "2026-09-30",
+  "industry": [
+   "AI"
+  ],
+  "link": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws4286933967-doc4822970058"
+ },
+ {
   "id": "00a6bae1-10e6-4a6b-8200-7f7ff6ad2711",
   "title": "Request for Proposals for Red Light Camera System Supply & Maintenance Services ",
   "country": "Canada",
@@ -88,17 +99,6 @@
    "Enforcement Systems"
   ],
   "link": "www.toronto.ca/business-economy/doing-business-with-the-city/searching-bidding-on-city-contracts/toronto-bids-portal/#all/d004f6eb-b219-4555-b7e1-02c1e7cbf9a5"
- },
- {
-  "id": "3b001615-36a1-45e3-aa9e-01f87895e92b",
-  "title": "Invitation to Qualify to Canadian Government’s Artificial Intelligence Source List",
-  "country": "Canada",
-  "organisation": "Public Services and Procurement Canada",
-  "deadline": "2026-09-30",
-  "industry": [
-   "AI"
-  ],
-  "link": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/ws4286933967-doc4822970058"
  },
  {
   "id": "6f9d485a-ce9d-4408-a84c-a4759c9d92b3",
@@ -225,6 +225,17 @@
   "link": "https://ontariotenders.app.jaggaer.com/esop/guest/go/public/opportunity/current?locale=en_CA&opportunityId=120518"
  },
  {
+  "id": "51562c6f-c5e0-4a16-a529-75c419a5f009",
+  "title": "Provision of Audit Services: Validation of Geo Fenced Bus Routes",
+  "country": "Canada",
+  "organisation": "Metrolinx",
+  "deadline": "2026-12-16",
+  "industry": [
+   "ITS"
+  ],
+  "link": "https://www.metrolinx.merx.com/public/solicitations/4209649118/abstract?origin=0"
+ },
+ {
   "id": "adbcb3c1-6af8-4b6e-bbc7-a1a08ecd8fd8",
   "title": "Request for Information: Mobile Driver's Licence (mDL) ",
   "country": "Canada",
@@ -234,5 +245,16 @@
    "Data & Software"
   ],
   "link": "https://ontariotenders.app.jaggaer.com/esop/guest/go/public/opportunity/current?locale=en_CA&opportunityId=120492"
+ },
+ {
+  "id": "1885e651-208c-48b7-9400-1d79e75ff560",
+  "title": "Oversize/Overweight (O/O) Permitting System",
+  "country": "Canada",
+  "organisation": "Government of Ontario",
+  "deadline": "2026-12-18",
+  "industry": [
+   "Data & Software"
+  ],
+  "link": "https://ontariotenders.app.jaggaer.com/esop/guest/go/public/opportunity/current?locale=en_CA&opportunityId=120554 "
  }
 ]
