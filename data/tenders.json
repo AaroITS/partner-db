@@ -268,5 +268,39 @@
    "IoT"
   ],
   "link": "https://ontariotenders.app.jaggaer.com/esop/guest/go/public/opportunity/current?locale=en_CA&opportunityId=120543"
+ },
+ {
+  "id": "5ce0f4f5-90c4-4bb7-be57-c2c79dab9905",
+  "title": "RFI - Parking Garage Gate and Management Technologies for Municipal Facilities",
+  "country": "Canada",
+  "organisation": "The City of St. Catharines",
+  "deadline": "2026-12-22",
+  "industry": [
+   "Smart Parking"
+  ],
+  "link": "https://stcatharines.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/50494e0f-9b85-4b5b-ba05-5a59aa2810a8"
+ },
+ {
+  "id": "e33e56b1-7cb3-4432-82c4-0c010e3338dc",
+  "title": "Supply and Installation of Radar Speed Display Signs",
+  "country": "Canada",
+  "organisation": "The Town of Oakville",
+  "deadline": "2027-01-11",
+  "industry": [
+   "Displays",
+   "Traffic Signs"
+  ],
+  "link": "https://oakville.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/43d19842-e7d6-4dfe-8125-bc8bfc239e01"
+ },
+ {
+  "id": "1de99504-e3fb-49bc-83a6-5dbbbeaf96fb",
+  "title": "Advanced traffic signals at the intersection of Brock Road (R.R. 1) & Taunton Road (R.R. 4)",
+  "country": "Canada",
+  "organisation": "Regional Municipality of Durham",
+  "deadline": "2027-01-14",
+  "industry": [
+   "Traffic Signals"
+  ],
+  "link": "https://durham.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/2aad774f-10a8-4968-aac7-790c1747bbde"
  }
 ]
