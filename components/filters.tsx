@@ -5,6 +5,7 @@ import {
   ACCENT_WASH,
   BODY,
   BORDER,
+  INK,
   MUTED,
 } from "@/lib/theme";
 
@@ -185,6 +186,87 @@ export function ClearFilters({
       >
         Clear all filters
       </Link>
+    </div>
+  );
+}
+
+/* Sets a single-value param, keeping every other filter. Unlike toggleHref,
+   choosing an option replaces the current one rather than switching it off —
+   there is always a sort order, so there is nothing to turn off. */
+export function setHref(
+  params: Record<string, Param>,
+  key: string,
+  value: string,
+  basePath: string,
+) {
+  const next = new URLSearchParams();
+
+  for (const [k, v] of Object.entries(params)) {
+    if (k === key) continue;
+    for (const item of list(v)) next.append(k, item);
+  }
+  next.set(key, value);
+
+  const qs = next.toString();
+  return qs ? `${basePath}?${qs}` : basePath;
+}
+
+type SortOption = { value: string; label: string };
+
+/* A two-way switch: label · switch · label, with the knob's position showing
+   which is active. All three are links to the same two URLs, so the control
+   needs no JavaScript and the state stays in the address bar. Exactly two
+   options. */
+export function SortToggle({
+  options,
+  current,
+  param,
+  params,
+  basePath,
+}: {
+  options: SortOption[];
+  current: string;
+  param: string;
+  params: Record<string, Param>;
+  basePath: string;
+}) {
+  const [first, second] = options;
+  const isSecond = current === second.value;
+  const other = isSecond ? first : second;
+
+  const label = (o: SortOption, active: boolean) => (
+    <Link
+      href={setHref(params, param, o.value, basePath)}
+      aria-current={active ? "true" : undefined}
+      style={{ color: active ? INK : MUTED }}
+      className={
+        active ? "font-semibold" : "transition-colors hover:text-[#0A0A0B]"
+      }
+    >
+      {o.label}
+    </Link>
+  );
+
+  return (
+    <div className="mb-2.5 flex flex-wrap items-center justify-end gap-x-2.5 gap-y-1 text-[12px]">
+      {label(first, !isSecond)}
+
+      {/* The switch flips to whichever option isn't current, so it does the
+          same job as clicking the other label. */}
+      <Link
+        href={setHref(params, param, other.value, basePath)}
+        aria-label={`Sort by ${other.label}`}
+        style={{ borderColor: BORDER }}
+        className="relative inline-block h-[18px] w-[34px] shrink-0 rounded-full border bg-white"
+      >
+        <span
+          aria-hidden
+          style={{ backgroundColor: ACCENT, left: isSecond ? "19px" : "3px" }}
+          className="absolute top-1/2 h-3 w-3 -translate-y-1/2 rounded-full transition-[left] duration-200"
+        />
+      </Link>
+
+      {label(second, isSecond)}
     </div>
   );
 }

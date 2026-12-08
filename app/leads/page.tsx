@@ -20,6 +20,7 @@ import {
   ClearFilters,
   Facet,
   SearchBox,
+  SortToggle,
   list,
   tally,
   type Param,
@@ -54,7 +55,16 @@ type Search = {
   q?: string;
   country?: Param;
   industry?: Param;
+  sort?: string;
 };
+
+/* Most runway first by default: a tender closing in three days is no use to
+   an SME that needs weeks to prepare a bid. Anyone watching for things about
+   to lapse can flip it. */
+const SORTS = [
+  { value: "latest", label: "Most time left" },
+  { value: "soonest", label: "Closing soonest" },
+];
 
 export default async function Leads({
   searchParams,
@@ -69,6 +79,7 @@ export default async function Leads({
   const pickedCountries = list(params.country);
   const pickedIndustries = list(params.industry);
   const query = typeof params.q === "string" ? params.q : "";
+  const sort = params.sort === "soonest" ? "soonest" : "latest";
 
   // Compared as YYYY-MM-DD strings, which sort correctly and sidestep
   // timezone drift entirely.
@@ -98,11 +109,15 @@ export default async function Leads({
       // Open leads first.
       if (aOpen !== bOpen) return aOpen ? -1 : 1;
 
-      // Within open leads, soonest deadline first — those need attention now.
-      // Within expired ones, most recent first, since old ones matter least.
       if (a.deadline === null) return 1;
       if (b.deadline === null) return -1;
-      return aOpen
+
+      // Closed leads always run most recently closed first — "closing
+      // soonest" among things that already closed would just surface the
+      // oldest, which nobody wants. Only the open group follows the toggle.
+      if (!aOpen) return b.deadline.localeCompare(a.deadline);
+
+      return sort === "soonest"
         ? a.deadline.localeCompare(b.deadline)
         : b.deadline.localeCompare(a.deadline);
     });
@@ -179,6 +194,16 @@ export default async function Leads({
             partners from the same country operating in relevant industries.
           </p>
         </About>
+
+        {results.length > 1 && (
+          <SortToggle
+            options={SORTS}
+            current={sort}
+            param="sort"
+            params={params as Record<string, Param>}
+            basePath={BASE}
+          />
+        )}
 
         {results.length === 0 ? (
           <EmptyState>
