@@ -1,5 +1,16 @@
 [
  {
+  "id": "7e0d65c4-0f7e-4edd-a310-b5beaccc8a01",
+  "title": "Roadwork Scheduling System (RSS) Replacement Solution",
+  "country": "Canada",
+  "organisation": "The Ministry of Transportation of Ontario",
+  "deadline": "2026-01-21",
+  "industry": [
+   "Data & Software"
+  ],
+  "link": "https://ontariotenders.app.jaggaer.com/esop/guest/go/public/opportunity/current?locale=en_CA&opportunityId=120594"
+ },
+ {
   "id": "61082fc2-afbe-4ca4-956f-a437d9c270fc",
   "title": "Supply and Delivery of Traffic Signal Heads and LED Modules",
   "country": "Canada",
@@ -202,17 +213,6 @@
   "link": "https://www.merx.com/public/supplier/solicitations/notice/22785018740/abstract?origin=0"
  },
  {
-  "id": "46737080-3ed3-4f68-92b7-a8c43f3936a8",
-  "title": "Data Product Subscription – Mobile/Location Data",
-  "country": "Canada",
-  "organisation": "The Ministry of Public and Business Services Delivery and Procurement",
-  "deadline": "2026-12-14",
-  "industry": [
-   "Data & Software"
-  ],
-  "link": "https://ontariotenders.app.jaggaer.com/esop/guest/go/public/opportunity/current?locale=en_CA&opportunityId=120518"
- },
- {
   "id": "ad582c01-465b-4999-ab4d-4c50f0fa55b7",
   "title": "Integrated Transportation Asset Management Solution",
   "country": "Canada",
@@ -223,6 +223,17 @@
    "ITS"
   ],
   "link": "https://www.merx.com/public/supplier/solicitations/notice/444223713877/abstract?origin=0"
+ },
+ {
+  "id": "46737080-3ed3-4f68-92b7-a8c43f3936a8",
+  "title": "Data Product Subscription – Mobile/Location Data",
+  "country": "Canada",
+  "organisation": "The Ministry of Public and Business Services Delivery and Procurement",
+  "deadline": "2026-12-14",
+  "industry": [
+   "Data & Software"
+  ],
+  "link": "https://ontariotenders.app.jaggaer.com/esop/guest/go/public/opportunity/current?locale=en_CA&opportunityId=120518"
  },
  {
   "id": "51562c6f-c5e0-4a16-a529-75c419a5f009",
@@ -247,17 +258,6 @@
   "link": "https://ontariotenders.app.jaggaer.com/esop/guest/go/public/opportunity/current?locale=en_CA&opportunityId=120492"
  },
  {
-  "id": "1885e651-208c-48b7-9400-1d79e75ff560",
-  "title": "Oversize/Overweight (O/O) Permitting System",
-  "country": "Canada",
-  "organisation": "Government of Ontario",
-  "deadline": "2026-12-18",
-  "industry": [
-   "Data & Software"
-  ],
-  "link": "https://ontariotenders.app.jaggaer.com/esop/guest/go/public/opportunity/current?locale=en_CA&opportunityId=120554 "
- },
- {
   "id": "569d0de3-45ed-430f-9ec5-ddf46965b9a0",
   "title": "Supply and Delivery of Great Lakes Buoy Data Loggers, Communications Equipment and Peripherals",
   "country": "Canada",
@@ -270,6 +270,17 @@
   "link": "https://ontariotenders.app.jaggaer.com/esop/guest/go/public/opportunity/current?locale=en_CA&opportunityId=120543"
  },
  {
+  "id": "1885e651-208c-48b7-9400-1d79e75ff560",
+  "title": "Oversize/Overweight (O/O) Permitting System",
+  "country": "Canada",
+  "organisation": "Government of Ontario",
+  "deadline": "2026-12-18",
+  "industry": [
+   "Data & Software"
+  ],
+  "link": "https://ontariotenders.app.jaggaer.com/esop/guest/go/public/opportunity/current?locale=en_CA&opportunityId=120554 "
+ },
+ {
   "id": "5ce0f4f5-90c4-4bb7-be57-c2c79dab9905",
   "title": "RFI - Parking Garage Gate and Management Technologies for Municipal Facilities",
   "country": "Canada",
@@ -279,6 +290,18 @@
    "Smart Parking"
   ],
   "link": "https://stcatharines.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/50494e0f-9b85-4b5b-ba05-5a59aa2810a8"
+ },
+ {
+  "id": "c39307e8-4a1f-405c-baf0-9ab5fe34d646",
+  "title": "Pavement Management Software",
+  "country": "Canada",
+  "organisation": "The Town of Ajax",
+  "deadline": "2027-01-08",
+  "industry": [
+   "Infrastructure Monitoring",
+   "Data & Software"
+  ],
+  "link": "https://ajax.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/2975ddfe-0b6b-4406-b4d0-eb27cd502460"
  },
  {
   "id": "e33e56b1-7cb3-4432-82c4-0c010e3338dc",
